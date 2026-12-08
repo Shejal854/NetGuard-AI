@@ -11,6 +11,29 @@ NetGuard AI is a full-stack network security platform that lets administrators m
 
 ---
 
+## Screenshots
+
+### Dashboard
+Overview of network security activity, blocked threats, severity statistics, and traffic trends.
+
+![NetGuard AI Dashboard](Dashboard.png)
+
+### Threat Monitoring
+Monitor detected threats with severity levels, source IPs, protocols, ML anomaly scores, and blocking actions.
+
+![Threat Monitoring](threatMonitor.png)
+
+### Live Logs
+Real-time network traffic logs showing allowed, blocked, and suspicious activities.
+
+![Live Logs](livelogs.png)
+
+### Threat Heatmap
+Visualize threat activity patterns across different days and hours to identify peak attack periods.
+
+![Threat Heatmap](heatmap.png)
+
+
 ## Tech Stack
 
 | Layer | Technology |
